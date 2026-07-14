@@ -1,0 +1,11 @@
+{
+    "model_path": "C:\\Users\\MSI\\OneDrive\\M\u00e1y t\u00ednh\\relagent\\models\\best_model.pt",
+    "eval_seed": 0,
+    "total_episodes": 30,
+    "mean_score": 33.46666666666667,
+    "std_score": 0.618241233033047,
+    "min_score": 32.0,
+    "max_score": 34.0,
+    "median_score": 34.0,
+    "average_episode_length": 2048.0
+}

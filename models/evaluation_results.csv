@@ -1,0 +1,2 @@
+model_path,eval_seed,total_episodes,mean_score,std_score,min_score,max_score,median_score,average_episode_length
+C:\Users\MSI\OneDrive\Máy tính\relagent\models\best_model.pt,0,30,33.46666666666667,0.618241233033047,32.0,34.0,34.0,2048.0
